@@ -10,7 +10,7 @@ import {
 const ALL_TONES: Tone[] = [1, 2, 3, 4, 5]
 
 /** Max mean-squared error (semitones²) to count a syllable as matching its target tone. */
-const TONE_MATCH_THRESHOLD = 6
+const TONE_MATCH_THRESHOLD = 8
 
 /** Minimum voiced pitch frames needed to classify a syllable. */
 const MIN_PITCH_POINTS = 3
@@ -119,9 +119,14 @@ export async function localPitchScore(
       detected === expectedTone &&
       expectedError <= TONE_MATCH_THRESHOLD
 
+    // Continuous score from how well the contour fits the expected tone, with a
+    // graded (not cliff) penalty: unreadable pitch is floored low, a genuinely
+    // wrong tone is scaled down, a right-but-imperfect tone keeps its raw score.
     let segmentScore = fitErrorToScore(expectedError)
-    if (!toneCorrect) {
-      segmentScore = Math.min(segmentScore, detected === null ? 35 : 55)
+    if (detected === null) {
+      segmentScore = Math.min(segmentScore, 40)
+    } else if (detected !== expectedTone) {
+      segmentScore = Math.round(segmentScore * 0.6)
     }
 
     return {

@@ -47,7 +47,16 @@ export function useRecorder() {
     setState('requesting')
     let stream: MediaStream
     try {
-      stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+      // Disable the browser's voice-processing: AGC, noise suppression, and
+      // echo cancellation all distort the raw F0 contour we measure for tones.
+      stream = await navigator.mediaDevices.getUserMedia({
+        audio: {
+          echoCancellation: false,
+          noiseSuppression: false,
+          autoGainControl: false,
+          channelCount: 1,
+        },
+      })
     } catch (err) {
       setState('idle')
       if (err instanceof DOMException) {

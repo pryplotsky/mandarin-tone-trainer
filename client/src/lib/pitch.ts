@@ -48,6 +48,40 @@ async function decodeMono(
   return { samples: out, sampleRate: audio.sampleRate }
 }
 
+/**
+ * Crop leading/trailing silence (breath, room tone) using a short-window RMS
+ * envelope. Edge silence otherwise skews the equal-time syllable split and the
+ * speaker-mean pitch reference.
+ */
+function trimSilence(samples: Float32Array, sampleRate: number): Float32Array {
+  const win = Math.max(1, Math.floor(sampleRate * 0.02)) // 20 ms frames
+  let peakRms = 0
+  const rms: number[] = []
+  for (let i = 0; i < samples.length; i += win) {
+    let sum = 0
+    const end = Math.min(i + win, samples.length)
+    for (let j = i; j < end; j++) sum += samples[j] * samples[j]
+    const r = Math.sqrt(sum / (end - i))
+    rms.push(r)
+    if (r > peakRms) peakRms = r
+  }
+  if (peakRms === 0) return samples
+
+  // Speech = frames above 12% of the loudest frame.
+  const gate = peakRms * 0.12
+  let first = rms.findIndex((r) => r >= gate)
+  let last = rms.length - 1
+  while (last > first && rms[last] < gate) last--
+  if (first < 0) return samples
+
+  // Keep a small margin around the detected speech so onsets aren't clipped.
+  first = Math.max(0, first - 1)
+  last = Math.min(rms.length - 1, last + 1)
+  const start = first * win
+  const end = Math.min(samples.length, (last + 1) * win)
+  return samples.subarray(start, end)
+}
+
 /** Run pitchy over the samples, keeping confident voiced frames in vocal range. */
 function extractContour(
   samples: Float32Array,
@@ -63,7 +97,48 @@ function extractContour(
       points.push({ time: i / sampleRate, hz })
     }
   }
-  return points
+  return medianSmoothHz(correctOctaveJumps(points))
+}
+
+/**
+ * pitchy occasionally reports a pitch an octave off (half/double the true F0).
+ * A single such frame creates a fake dip/spike that corrupts tone scoring, so
+ * fold any frame that sits ~±12 semitones from the running median back in.
+ */
+function correctOctaveJumps(points: ContourPoint[]): ContourPoint[] {
+  if (points.length < 3) return points
+  const out: ContourPoint[] = []
+  for (let i = 0; i < points.length; i++) {
+    const ref = out.length ? out[out.length - 1].hz : points[i].hz
+    let hz = points[i].hz
+    // Try octave folds and keep the candidate closest to the reference.
+    for (const factor of [0.5, 2]) {
+      const cand = hz * factor
+      if (
+        cand >= MIN_HZ &&
+        cand <= MAX_HZ &&
+        Math.abs(Math.log2(cand / ref)) < Math.abs(Math.log2(hz / ref))
+      ) {
+        hz = cand
+      }
+    }
+    out.push({ time: points[i].time, hz })
+  }
+  return out
+}
+
+/** Replace each frame's Hz with the median of a small window — kills outliers. */
+function medianSmoothHz(points: ContourPoint[], radius = 2): ContourPoint[] {
+  if (points.length < 3) return points
+  return points.map((p, i) => {
+    const lo = Math.max(0, i - radius)
+    const hi = Math.min(points.length, i + radius + 1)
+    const window = points
+      .slice(lo, hi)
+      .map((q) => q.hz)
+      .sort((a, b) => a - b)
+    return { time: p.time, hz: window[Math.floor(window.length / 2)] }
+  })
 }
 
 /**
@@ -111,7 +186,8 @@ export async function extractSyllableContours(
 ): Promise<SyllableContour[] | null> {
   try {
     const { samples, sampleRate } = await decodeMono(blob)
-    const contour = toSemitones(extractContour(samples, sampleRate))
+    const trimmed = trimSilence(samples, sampleRate)
+    const contour = toSemitones(extractContour(trimmed, sampleRate))
     return splitSyllables(contour, syllableCount)
   } catch {
     return null
@@ -128,10 +204,13 @@ export const TARGET_SHAPES: Record<Tone, { x: number; y: number }[]> = {
     { x: 0, y: -4 },
     { x: 1, y: 4 },
   ],
+  // Tone 3 in isolation/connected speech is usually a low dip ("half T3") with
+  // only a slight final recovery — not the full textbook rise. Targeting a hard
+  // rise to +2 over-penalized correct low-dipping productions.
   3: [
-    { x: 0, y: -1 },
-    { x: 0.45, y: -6 },
-    { x: 1, y: 2 },
+    { x: 0, y: -2 },
+    { x: 0.5, y: -6 },
+    { x: 1, y: -2 },
   ],
   4: [
     { x: 0, y: 5 },
