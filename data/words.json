@@ -1,0 +1,3937 @@
+[
+  {
+    "id": "yi1",
+    "hanzi": "一",
+    "pinyinMarks": "yī",
+    "pinyinNumbers": "yi1",
+    "syllables": [
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "one",
+    "audioUrl": null
+  },
+  {
+    "id": "er4",
+    "hanzi": "二",
+    "pinyinMarks": "èr",
+    "pinyinNumbers": "er4",
+    "syllables": [
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "two",
+    "audioUrl": null
+  },
+  {
+    "id": "san1",
+    "hanzi": "三",
+    "pinyinMarks": "sān",
+    "pinyinNumbers": "san1",
+    "syllables": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "three",
+    "audioUrl": null
+  },
+  {
+    "id": "si4",
+    "hanzi": "四",
+    "pinyinMarks": "sì",
+    "pinyinNumbers": "si4",
+    "syllables": [
+      {
+        "char": "四",
+        "pinyin": "sì",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "four",
+    "audioUrl": null
+  },
+  {
+    "id": "wu3",
+    "hanzi": "五",
+    "pinyinMarks": "wǔ",
+    "pinyinNumbers": "wu3",
+    "syllables": [
+      {
+        "char": "五",
+        "pinyin": "wǔ",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "five",
+    "audioUrl": null
+  },
+  {
+    "id": "liu4",
+    "hanzi": "六",
+    "pinyinMarks": "liù",
+    "pinyinNumbers": "liu4",
+    "syllables": [
+      {
+        "char": "六",
+        "pinyin": "liù",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "six",
+    "audioUrl": null
+  },
+  {
+    "id": "qi1",
+    "hanzi": "七",
+    "pinyinMarks": "qī",
+    "pinyinNumbers": "qi1",
+    "syllables": [
+      {
+        "char": "七",
+        "pinyin": "qī",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "seven",
+    "audioUrl": null
+  },
+  {
+    "id": "ba1",
+    "hanzi": "八",
+    "pinyinMarks": "bā",
+    "pinyinNumbers": "ba1",
+    "syllables": [
+      {
+        "char": "八",
+        "pinyin": "bā",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "eight",
+    "audioUrl": null
+  },
+  {
+    "id": "jiu3",
+    "hanzi": "九",
+    "pinyinMarks": "jiǔ",
+    "pinyinNumbers": "jiu3",
+    "syllables": [
+      {
+        "char": "九",
+        "pinyin": "jiǔ",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "nine",
+    "audioUrl": null
+  },
+  {
+    "id": "shi2",
+    "hanzi": "十",
+    "pinyinMarks": "shí",
+    "pinyinNumbers": "shi2",
+    "syllables": [
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers",
+      "hsk1"
+    ],
+    "definition": "ten",
+    "audioUrl": null
+  },
+  {
+    "id": "ling2",
+    "hanzi": "零",
+    "pinyinMarks": "líng",
+    "pinyinNumbers": "ling2",
+    "syllables": [
+      {
+        "char": "零",
+        "pinyin": "líng",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "zero",
+    "audioUrl": null
+  },
+  {
+    "id": "bai3",
+    "hanzi": "百",
+    "pinyinMarks": "bǎi",
+    "pinyinNumbers": "bai3",
+    "syllables": [
+      {
+        "char": "百",
+        "pinyin": "bǎi",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "hundred",
+    "audioUrl": null
+  },
+  {
+    "id": "qian1",
+    "hanzi": "千",
+    "pinyinMarks": "qiān",
+    "pinyinNumbers": "qian1",
+    "syllables": [
+      {
+        "char": "千",
+        "pinyin": "qiān",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "thousand",
+    "audioUrl": null
+  },
+  {
+    "id": "liang3",
+    "hanzi": "两",
+    "pinyinMarks": "liǎng",
+    "pinyinNumbers": "liang3",
+    "syllables": [
+      {
+        "char": "两",
+        "pinyin": "liǎng",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "two (of something)",
+    "audioUrl": null
+  },
+  {
+    "id": "shi2yi1",
+    "hanzi": "十一",
+    "pinyinMarks": "shíyī",
+    "pinyinNumbers": "shi2yi1",
+    "syllables": [
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "eleven",
+    "audioUrl": null
+  },
+  {
+    "id": "shi2er4",
+    "hanzi": "十二",
+    "pinyinMarks": "shíèr",
+    "pinyinNumbers": "shi2er4",
+    "syllables": [
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "twelve",
+    "audioUrl": null
+  },
+  {
+    "id": "shi2wu3",
+    "hanzi": "十五",
+    "pinyinMarks": "shíwǔ",
+    "pinyinNumbers": "shi2wu3",
+    "syllables": [
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "五",
+        "pinyin": "wǔ",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "fifteen",
+    "audioUrl": null
+  },
+  {
+    "id": "er4shi2",
+    "hanzi": "二十",
+    "pinyinMarks": "èrshí",
+    "pinyinNumbers": "er4shi2",
+    "syllables": [
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "tone": 4
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "twenty",
+    "audioUrl": null
+  },
+  {
+    "id": "san1shi2",
+    "hanzi": "三十",
+    "pinyinMarks": "sānshí",
+    "pinyinNumbers": "san1shi2",
+    "syllables": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "tone": 1
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "thirty",
+    "audioUrl": null
+  },
+  {
+    "id": "si4shi2",
+    "hanzi": "四十",
+    "pinyinMarks": "sìshí",
+    "pinyinNumbers": "si4shi2",
+    "syllables": [
+      {
+        "char": "四",
+        "pinyin": "sì",
+        "tone": 4
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "forty",
+    "audioUrl": null
+  },
+  {
+    "id": "wu3shi2",
+    "hanzi": "五十",
+    "pinyinMarks": "wǔshí",
+    "pinyinNumbers": "wu3shi2",
+    "syllables": [
+      {
+        "char": "五",
+        "pinyin": "wǔ",
+        "tone": 3
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "fifty",
+    "audioUrl": null
+  },
+  {
+    "id": "yi4bai3",
+    "hanzi": "一百",
+    "pinyinMarks": "yìbǎi",
+    "pinyinNumbers": "yi4bai3",
+    "syllables": [
+      {
+        "char": "一",
+        "pinyin": "yì",
+        "tone": 4
+      },
+      {
+        "char": "百",
+        "pinyin": "bǎi",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "one hundred",
+    "audioUrl": null
+  },
+  {
+    "id": "liang3bai3",
+    "hanzi": "两百",
+    "pinyinMarks": "liǎngbǎi",
+    "pinyinNumbers": "liang3bai3",
+    "syllables": [
+      {
+        "char": "两",
+        "pinyin": "liǎng",
+        "tone": 3
+      },
+      {
+        "char": "百",
+        "pinyin": "bǎi",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "two hundred",
+    "audioUrl": null
+  },
+  {
+    "id": "yi4qian1",
+    "hanzi": "一千",
+    "pinyinMarks": "yìqiān",
+    "pinyinNumbers": "yi4qian1",
+    "syllables": [
+      {
+        "char": "一",
+        "pinyin": "yì",
+        "tone": 4
+      },
+      {
+        "char": "千",
+        "pinyin": "qiān",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "one thousand",
+    "audioUrl": null
+  },
+  {
+    "id": "er4shi2yi1",
+    "hanzi": "二十一",
+    "pinyinMarks": "èrshíyī",
+    "pinyinNumbers": "er4shi2yi1",
+    "syllables": [
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "tone": 4
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "twenty-one",
+    "audioUrl": null
+  },
+  {
+    "id": "er4shi2san1",
+    "hanzi": "二十三",
+    "pinyinMarks": "èrshísān",
+    "pinyinNumbers": "er4shi2san1",
+    "syllables": [
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "tone": 4
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "twenty-three",
+    "audioUrl": null
+  },
+  {
+    "id": "er4shi2wu3",
+    "hanzi": "二十五",
+    "pinyinMarks": "èrshíwǔ",
+    "pinyinNumbers": "er4shi2wu3",
+    "syllables": [
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "tone": 4
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "五",
+        "pinyin": "wǔ",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "twenty-five",
+    "audioUrl": null
+  },
+  {
+    "id": "san1shi2liu4",
+    "hanzi": "三十六",
+    "pinyinMarks": "sānshíliù",
+    "pinyinNumbers": "san1shi2liu4",
+    "syllables": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "tone": 1
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "六",
+        "pinyin": "liù",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "thirty-six",
+    "audioUrl": null
+  },
+  {
+    "id": "si4shi2qi1",
+    "hanzi": "四十七",
+    "pinyinMarks": "sìshíqī",
+    "pinyinNumbers": "si4shi2qi1",
+    "syllables": [
+      {
+        "char": "四",
+        "pinyin": "sì",
+        "tone": 4
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "七",
+        "pinyin": "qī",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "forty-seven",
+    "audioUrl": null
+  },
+  {
+    "id": "wu3shi2ba1",
+    "hanzi": "五十八",
+    "pinyinMarks": "wǔshíbā",
+    "pinyinNumbers": "wu3shi2ba1",
+    "syllables": [
+      {
+        "char": "五",
+        "pinyin": "wǔ",
+        "tone": 3
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "八",
+        "pinyin": "bā",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "fifty-eight",
+    "audioUrl": null
+  },
+  {
+    "id": "liu4shi2jiu3",
+    "hanzi": "六十九",
+    "pinyinMarks": "liùshíjiǔ",
+    "pinyinNumbers": "liu4shi2jiu3",
+    "syllables": [
+      {
+        "char": "六",
+        "pinyin": "liù",
+        "tone": 4
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "九",
+        "pinyin": "jiǔ",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "sixty-nine",
+    "audioUrl": null
+  },
+  {
+    "id": "qi1shi2er4",
+    "hanzi": "七十二",
+    "pinyinMarks": "qīshíèr",
+    "pinyinNumbers": "qi1shi2er4",
+    "syllables": [
+      {
+        "char": "七",
+        "pinyin": "qī",
+        "tone": 1
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "seventy-two",
+    "audioUrl": null
+  },
+  {
+    "id": "ba1shi2ba1",
+    "hanzi": "八十八",
+    "pinyinMarks": "bāshíbā",
+    "pinyinNumbers": "ba1shi2ba1",
+    "syllables": [
+      {
+        "char": "八",
+        "pinyin": "bā",
+        "tone": 1
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "八",
+        "pinyin": "bā",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "eighty-eight",
+    "audioUrl": null
+  },
+  {
+    "id": "jiu3shi2jiu3",
+    "hanzi": "九十九",
+    "pinyinMarks": "jiǔshíjiǔ",
+    "pinyinNumbers": "jiu3shi2jiu3",
+    "syllables": [
+      {
+        "char": "九",
+        "pinyin": "jiǔ",
+        "tone": 3
+      },
+      {
+        "char": "十",
+        "pinyin": "shí",
+        "tone": 2
+      },
+      {
+        "char": "九",
+        "pinyin": "jiǔ",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "numbers"
+    ],
+    "definition": "ninety-nine",
+    "audioUrl": null
+  },
+  {
+    "id": "shui3",
+    "hanzi": "水",
+    "pinyinMarks": "shuǐ",
+    "pinyinNumbers": "shui3",
+    "syllables": [
+      {
+        "char": "水",
+        "pinyin": "shuǐ",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food",
+      "hsk1"
+    ],
+    "definition": "water",
+    "audioUrl": null
+  },
+  {
+    "id": "cha2",
+    "hanzi": "茶",
+    "pinyinMarks": "chá",
+    "pinyinNumbers": "cha2",
+    "syllables": [
+      {
+        "char": "茶",
+        "pinyin": "chá",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food",
+      "hsk1"
+    ],
+    "definition": "tea",
+    "audioUrl": null
+  },
+  {
+    "id": "rou4",
+    "hanzi": "肉",
+    "pinyinMarks": "ròu",
+    "pinyinNumbers": "rou4",
+    "syllables": [
+      {
+        "char": "肉",
+        "pinyin": "ròu",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "meat",
+    "audioUrl": null
+  },
+  {
+    "id": "yu2",
+    "hanzi": "鱼",
+    "pinyinMarks": "yú",
+    "pinyinNumbers": "yu2",
+    "syllables": [
+      {
+        "char": "鱼",
+        "pinyin": "yú",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "fish",
+    "audioUrl": null
+  },
+  {
+    "id": "cai4",
+    "hanzi": "菜",
+    "pinyinMarks": "cài",
+    "pinyinNumbers": "cai4",
+    "syllables": [
+      {
+        "char": "菜",
+        "pinyin": "cài",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food",
+      "hsk1"
+    ],
+    "definition": "dish; vegetable",
+    "audioUrl": null
+  },
+  {
+    "id": "fan4",
+    "hanzi": "饭",
+    "pinyinMarks": "fàn",
+    "pinyinNumbers": "fan4",
+    "syllables": [
+      {
+        "char": "饭",
+        "pinyin": "fàn",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "cooked rice; meal",
+    "audioUrl": null
+  },
+  {
+    "id": "dan4",
+    "hanzi": "蛋",
+    "pinyinMarks": "dàn",
+    "pinyinNumbers": "dan4",
+    "syllables": [
+      {
+        "char": "蛋",
+        "pinyin": "dàn",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "egg",
+    "audioUrl": null
+  },
+  {
+    "id": "tang2",
+    "hanzi": "糖",
+    "pinyinMarks": "táng",
+    "pinyinNumbers": "tang2",
+    "syllables": [
+      {
+        "char": "糖",
+        "pinyin": "táng",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "sugar; candy",
+    "audioUrl": null
+  },
+  {
+    "id": "yan2",
+    "hanzi": "盐",
+    "pinyinMarks": "yán",
+    "pinyinNumbers": "yan2",
+    "syllables": [
+      {
+        "char": "盐",
+        "pinyin": "yán",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "salt",
+    "audioUrl": null
+  },
+  {
+    "id": "you2",
+    "hanzi": "油",
+    "pinyinMarks": "yóu",
+    "pinyinNumbers": "you2",
+    "syllables": [
+      {
+        "char": "油",
+        "pinyin": "yóu",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "oil",
+    "audioUrl": null
+  },
+  {
+    "id": "tang1",
+    "hanzi": "汤",
+    "pinyinMarks": "tāng",
+    "pinyinNumbers": "tang1",
+    "syllables": [
+      {
+        "char": "汤",
+        "pinyin": "tāng",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "soup",
+    "audioUrl": null
+  },
+  {
+    "id": "jiu3-2",
+    "hanzi": "酒",
+    "pinyinMarks": "jiǔ",
+    "pinyinNumbers": "jiu3",
+    "syllables": [
+      {
+        "char": "酒",
+        "pinyin": "jiǔ",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "food"
+    ],
+    "definition": "alcohol; wine",
+    "audioUrl": null
+  },
+  {
+    "id": "mi3fan4",
+    "hanzi": "米饭",
+    "pinyinMarks": "mǐfàn",
+    "pinyinNumbers": "mi3fan4",
+    "syllables": [
+      {
+        "char": "米",
+        "pinyin": "mǐ",
+        "tone": 3
+      },
+      {
+        "char": "饭",
+        "pinyin": "fàn",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food",
+      "hsk1"
+    ],
+    "definition": "cooked rice",
+    "audioUrl": null
+  },
+  {
+    "id": "mian4tiao2",
+    "hanzi": "面条",
+    "pinyinMarks": "miàntiáo",
+    "pinyinNumbers": "mian4tiao2",
+    "syllables": [
+      {
+        "char": "面",
+        "pinyin": "miàn",
+        "tone": 4
+      },
+      {
+        "char": "条",
+        "pinyin": "tiáo",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food"
+    ],
+    "definition": "noodles",
+    "audioUrl": null
+  },
+  {
+    "id": "ji1dan4",
+    "hanzi": "鸡蛋",
+    "pinyinMarks": "jīdàn",
+    "pinyinNumbers": "ji1dan4",
+    "syllables": [
+      {
+        "char": "鸡",
+        "pinyin": "jī",
+        "tone": 1
+      },
+      {
+        "char": "蛋",
+        "pinyin": "dàn",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food",
+      "hsk1"
+    ],
+    "definition": "egg",
+    "audioUrl": null
+  },
+  {
+    "id": "ping2guo3",
+    "hanzi": "苹果",
+    "pinyinMarks": "píngguǒ",
+    "pinyinNumbers": "ping2guo3",
+    "syllables": [
+      {
+        "char": "苹",
+        "pinyin": "píng",
+        "tone": 2
+      },
+      {
+        "char": "果",
+        "pinyin": "guǒ",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food",
+      "hsk1"
+    ],
+    "definition": "apple",
+    "audioUrl": null
+  },
+  {
+    "id": "xiang1jiao1",
+    "hanzi": "香蕉",
+    "pinyinMarks": "xiāngjiāo",
+    "pinyinNumbers": "xiang1jiao1",
+    "syllables": [
+      {
+        "char": "香",
+        "pinyin": "xiāng",
+        "tone": 1
+      },
+      {
+        "char": "蕉",
+        "pinyin": "jiāo",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food"
+    ],
+    "definition": "banana",
+    "audioUrl": null
+  },
+  {
+    "id": "niu2nai3",
+    "hanzi": "牛奶",
+    "pinyinMarks": "niúnǎi",
+    "pinyinNumbers": "niu2nai3",
+    "syllables": [
+      {
+        "char": "牛",
+        "pinyin": "niú",
+        "tone": 2
+      },
+      {
+        "char": "奶",
+        "pinyin": "nǎi",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food",
+      "hsk1"
+    ],
+    "definition": "milk",
+    "audioUrl": null
+  },
+  {
+    "id": "ka1fei1",
+    "hanzi": "咖啡",
+    "pinyinMarks": "kāfēi",
+    "pinyinNumbers": "ka1fei1",
+    "syllables": [
+      {
+        "char": "咖",
+        "pinyin": "kā",
+        "tone": 1
+      },
+      {
+        "char": "啡",
+        "pinyin": "fēi",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food",
+      "hsk1"
+    ],
+    "definition": "coffee",
+    "audioUrl": null
+  },
+  {
+    "id": "mian4bao1",
+    "hanzi": "面包",
+    "pinyinMarks": "miànbāo",
+    "pinyinNumbers": "mian4bao1",
+    "syllables": [
+      {
+        "char": "面",
+        "pinyin": "miàn",
+        "tone": 4
+      },
+      {
+        "char": "包",
+        "pinyin": "bāo",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food"
+    ],
+    "definition": "bread",
+    "audioUrl": null
+  },
+  {
+    "id": "jiao3zi3",
+    "hanzi": "饺子",
+    "pinyinMarks": "jiǎozǐ",
+    "pinyinNumbers": "jiao3zi3",
+    "syllables": [
+      {
+        "char": "饺",
+        "pinyin": "jiǎo",
+        "tone": 3
+      },
+      {
+        "char": "子",
+        "pinyin": "zǐ",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food"
+    ],
+    "definition": "dumpling",
+    "audioUrl": null
+  },
+  {
+    "id": "xi1gua1",
+    "hanzi": "西瓜",
+    "pinyinMarks": "xīguā",
+    "pinyinNumbers": "xi1gua1",
+    "syllables": [
+      {
+        "char": "西",
+        "pinyin": "xī",
+        "tone": 1
+      },
+      {
+        "char": "瓜",
+        "pinyin": "guā",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food"
+    ],
+    "definition": "watermelon",
+    "audioUrl": null
+  },
+  {
+    "id": "pu2tao2",
+    "hanzi": "葡萄",
+    "pinyinMarks": "pútáo",
+    "pinyinNumbers": "pu2tao2",
+    "syllables": [
+      {
+        "char": "葡",
+        "pinyin": "pú",
+        "tone": 2
+      },
+      {
+        "char": "萄",
+        "pinyin": "táo",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food"
+    ],
+    "definition": "grape",
+    "audioUrl": null
+  },
+  {
+    "id": "dan4gao1",
+    "hanzi": "蛋糕",
+    "pinyinMarks": "dàngāo",
+    "pinyinNumbers": "dan4gao1",
+    "syllables": [
+      {
+        "char": "蛋",
+        "pinyin": "dàn",
+        "tone": 4
+      },
+      {
+        "char": "糕",
+        "pinyin": "gāo",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "food"
+    ],
+    "definition": "cake",
+    "audioUrl": null
+  },
+  {
+    "id": "qiao3ke4li4",
+    "hanzi": "巧克力",
+    "pinyinMarks": "qiǎokèlì",
+    "pinyinNumbers": "qiao3ke4li4",
+    "syllables": [
+      {
+        "char": "巧",
+        "pinyin": "qiǎo",
+        "tone": 3
+      },
+      {
+        "char": "克",
+        "pinyin": "kè",
+        "tone": 4
+      },
+      {
+        "char": "力",
+        "pinyin": "lì",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "chocolate",
+    "audioUrl": null
+  },
+  {
+    "id": "san1ming2zhi4",
+    "hanzi": "三明治",
+    "pinyinMarks": "sānmíngzhì",
+    "pinyinNumbers": "san1ming2zhi4",
+    "syllables": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "tone": 1
+      },
+      {
+        "char": "明",
+        "pinyin": "míng",
+        "tone": 2
+      },
+      {
+        "char": "治",
+        "pinyin": "zhì",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "sandwich",
+    "audioUrl": null
+  },
+  {
+    "id": "bing1qi2lin2",
+    "hanzi": "冰淇淋",
+    "pinyinMarks": "bīngqílín",
+    "pinyinNumbers": "bing1qi2lin2",
+    "syllables": [
+      {
+        "char": "冰",
+        "pinyin": "bīng",
+        "tone": 1
+      },
+      {
+        "char": "淇",
+        "pinyin": "qí",
+        "tone": 2
+      },
+      {
+        "char": "淋",
+        "pinyin": "lín",
+        "tone": 2
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "ice cream",
+    "audioUrl": null
+  },
+  {
+    "id": "han4bao3bao1",
+    "hanzi": "汉堡包",
+    "pinyinMarks": "hànbǎobāo",
+    "pinyinNumbers": "han4bao3bao1",
+    "syllables": [
+      {
+        "char": "汉",
+        "pinyin": "hàn",
+        "tone": 4
+      },
+      {
+        "char": "堡",
+        "pinyin": "bǎo",
+        "tone": 3
+      },
+      {
+        "char": "包",
+        "pinyin": "bāo",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "hamburger",
+    "audioUrl": null
+  },
+  {
+    "id": "xi1hong2shi4",
+    "hanzi": "西红柿",
+    "pinyinMarks": "xīhóngshì",
+    "pinyinNumbers": "xi1hong2shi4",
+    "syllables": [
+      {
+        "char": "西",
+        "pinyin": "xī",
+        "tone": 1
+      },
+      {
+        "char": "红",
+        "pinyin": "hóng",
+        "tone": 2
+      },
+      {
+        "char": "柿",
+        "pinyin": "shì",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "tomato",
+    "audioUrl": null
+  },
+  {
+    "id": "bao4mi3hua1",
+    "hanzi": "爆米花",
+    "pinyinMarks": "bàomǐhuā",
+    "pinyinNumbers": "bao4mi3hua1",
+    "syllables": [
+      {
+        "char": "爆",
+        "pinyin": "bào",
+        "tone": 4
+      },
+      {
+        "char": "米",
+        "pinyin": "mǐ",
+        "tone": 3
+      },
+      {
+        "char": "花",
+        "pinyin": "huā",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "popcorn",
+    "audioUrl": null
+  },
+  {
+    "id": "bang4bang4tang2",
+    "hanzi": "棒棒糖",
+    "pinyinMarks": "bàngbàngtáng",
+    "pinyinNumbers": "bang4bang4tang2",
+    "syllables": [
+      {
+        "char": "棒",
+        "pinyin": "bàng",
+        "tone": 4
+      },
+      {
+        "char": "棒",
+        "pinyin": "bàng",
+        "tone": 4
+      },
+      {
+        "char": "糖",
+        "pinyin": "táng",
+        "tone": 2
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "lollipop",
+    "audioUrl": null
+  },
+  {
+    "id": "fang1bian4mian4",
+    "hanzi": "方便面",
+    "pinyinMarks": "fāngbiànmiàn",
+    "pinyinNumbers": "fang1bian4mian4",
+    "syllables": [
+      {
+        "char": "方",
+        "pinyin": "fāng",
+        "tone": 1
+      },
+      {
+        "char": "便",
+        "pinyin": "biàn",
+        "tone": 4
+      },
+      {
+        "char": "面",
+        "pinyin": "miàn",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "instant noodles",
+    "audioUrl": null
+  },
+  {
+    "id": "kuang4quan2shui3",
+    "hanzi": "矿泉水",
+    "pinyinMarks": "kuàngquánshuǐ",
+    "pinyinNumbers": "kuang4quan2shui3",
+    "syllables": [
+      {
+        "char": "矿",
+        "pinyin": "kuàng",
+        "tone": 4
+      },
+      {
+        "char": "泉",
+        "pinyin": "quán",
+        "tone": 2
+      },
+      {
+        "char": "水",
+        "pinyin": "shuǐ",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "mineral water",
+    "audioUrl": null
+  },
+  {
+    "id": "pu2tao2gan1",
+    "hanzi": "葡萄干",
+    "pinyinMarks": "pútáogān",
+    "pinyinNumbers": "pu2tao2gan1",
+    "syllables": [
+      {
+        "char": "葡",
+        "pinyin": "pú",
+        "tone": 2
+      },
+      {
+        "char": "萄",
+        "pinyin": "táo",
+        "tone": 2
+      },
+      {
+        "char": "干",
+        "pinyin": "gān",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "food"
+    ],
+    "definition": "raisin",
+    "audioUrl": null
+  },
+  {
+    "id": "jia1",
+    "hanzi": "家",
+    "pinyinMarks": "jiā",
+    "pinyinNumbers": "jia1",
+    "syllables": [
+      {
+        "char": "家",
+        "pinyin": "jiā",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family",
+      "hsk1"
+    ],
+    "definition": "home; family",
+    "audioUrl": null
+  },
+  {
+    "id": "fu4",
+    "hanzi": "父",
+    "pinyinMarks": "fù",
+    "pinyinNumbers": "fu4",
+    "syllables": [
+      {
+        "char": "父",
+        "pinyin": "fù",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "father",
+    "audioUrl": null
+  },
+  {
+    "id": "mu3",
+    "hanzi": "母",
+    "pinyinMarks": "mǔ",
+    "pinyinNumbers": "mu3",
+    "syllables": [
+      {
+        "char": "母",
+        "pinyin": "mǔ",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "mother",
+    "audioUrl": null
+  },
+  {
+    "id": "er2",
+    "hanzi": "儿",
+    "pinyinMarks": "ér",
+    "pinyinNumbers": "er2",
+    "syllables": [
+      {
+        "char": "儿",
+        "pinyin": "ér",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "son; child",
+    "audioUrl": null
+  },
+  {
+    "id": "nv3",
+    "hanzi": "女",
+    "pinyinMarks": "nǚ",
+    "pinyinNumbers": "nv3",
+    "syllables": [
+      {
+        "char": "女",
+        "pinyin": "nǚ",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "daughter; female",
+    "audioUrl": null
+  },
+  {
+    "id": "xiong1",
+    "hanzi": "兄",
+    "pinyinMarks": "xiōng",
+    "pinyinNumbers": "xiong1",
+    "syllables": [
+      {
+        "char": "兄",
+        "pinyin": "xiōng",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "elder brother",
+    "audioUrl": null
+  },
+  {
+    "id": "di4",
+    "hanzi": "弟",
+    "pinyinMarks": "dì",
+    "pinyinNumbers": "di4",
+    "syllables": [
+      {
+        "char": "弟",
+        "pinyin": "dì",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "younger brother",
+    "audioUrl": null
+  },
+  {
+    "id": "mei4",
+    "hanzi": "妹",
+    "pinyinMarks": "mèi",
+    "pinyinNumbers": "mei4",
+    "syllables": [
+      {
+        "char": "妹",
+        "pinyin": "mèi",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "younger sister",
+    "audioUrl": null
+  },
+  {
+    "id": "fu1",
+    "hanzi": "夫",
+    "pinyinMarks": "fū",
+    "pinyinNumbers": "fu1",
+    "syllables": [
+      {
+        "char": "夫",
+        "pinyin": "fū",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "husband",
+    "audioUrl": null
+  },
+  {
+    "id": "qi1-2",
+    "hanzi": "妻",
+    "pinyinMarks": "qī",
+    "pinyinNumbers": "qi1",
+    "syllables": [
+      {
+        "char": "妻",
+        "pinyin": "qī",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "wife",
+    "audioUrl": null
+  },
+  {
+    "id": "sun1",
+    "hanzi": "孙",
+    "pinyinMarks": "sūn",
+    "pinyinNumbers": "sun1",
+    "syllables": [
+      {
+        "char": "孙",
+        "pinyin": "sūn",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "family"
+    ],
+    "definition": "grandchild",
+    "audioUrl": null
+  },
+  {
+    "id": "ma1ma0",
+    "hanzi": "妈妈",
+    "pinyinMarks": "māma",
+    "pinyinNumbers": "ma1ma0",
+    "syllables": [
+      {
+        "char": "妈",
+        "pinyin": "mā",
+        "tone": 1
+      },
+      {
+        "char": "妈",
+        "pinyin": "ma",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family",
+      "hsk1"
+    ],
+    "definition": "mom",
+    "audioUrl": null
+  },
+  {
+    "id": "ba4ba0",
+    "hanzi": "爸爸",
+    "pinyinMarks": "bàba",
+    "pinyinNumbers": "ba4ba0",
+    "syllables": [
+      {
+        "char": "爸",
+        "pinyin": "bà",
+        "tone": 4
+      },
+      {
+        "char": "爸",
+        "pinyin": "ba",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family",
+      "hsk1"
+    ],
+    "definition": "dad",
+    "audioUrl": null
+  },
+  {
+    "id": "ge1ge0",
+    "hanzi": "哥哥",
+    "pinyinMarks": "gēge",
+    "pinyinNumbers": "ge1ge0",
+    "syllables": [
+      {
+        "char": "哥",
+        "pinyin": "gē",
+        "tone": 1
+      },
+      {
+        "char": "哥",
+        "pinyin": "ge",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family"
+    ],
+    "definition": "older brother",
+    "audioUrl": null
+  },
+  {
+    "id": "jie3jie0",
+    "hanzi": "姐姐",
+    "pinyinMarks": "jiějie",
+    "pinyinNumbers": "jie3jie0",
+    "syllables": [
+      {
+        "char": "姐",
+        "pinyin": "jiě",
+        "tone": 3
+      },
+      {
+        "char": "姐",
+        "pinyin": "jie",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family"
+    ],
+    "definition": "older sister",
+    "audioUrl": null
+  },
+  {
+    "id": "di4di0",
+    "hanzi": "弟弟",
+    "pinyinMarks": "dìdi",
+    "pinyinNumbers": "di4di0",
+    "syllables": [
+      {
+        "char": "弟",
+        "pinyin": "dì",
+        "tone": 4
+      },
+      {
+        "char": "弟",
+        "pinyin": "di",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family"
+    ],
+    "definition": "younger brother",
+    "audioUrl": null
+  },
+  {
+    "id": "mei4mei0",
+    "hanzi": "妹妹",
+    "pinyinMarks": "mèimei",
+    "pinyinNumbers": "mei4mei0",
+    "syllables": [
+      {
+        "char": "妹",
+        "pinyin": "mèi",
+        "tone": 4
+      },
+      {
+        "char": "妹",
+        "pinyin": "mei",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family"
+    ],
+    "definition": "younger sister",
+    "audioUrl": null
+  },
+  {
+    "id": "ye2ye0",
+    "hanzi": "爷爷",
+    "pinyinMarks": "yéye",
+    "pinyinNumbers": "ye2ye0",
+    "syllables": [
+      {
+        "char": "爷",
+        "pinyin": "yé",
+        "tone": 2
+      },
+      {
+        "char": "爷",
+        "pinyin": "ye",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family"
+    ],
+    "definition": "grandpa (paternal)",
+    "audioUrl": null
+  },
+  {
+    "id": "nai3nai0",
+    "hanzi": "奶奶",
+    "pinyinMarks": "nǎinai",
+    "pinyinNumbers": "nai3nai0",
+    "syllables": [
+      {
+        "char": "奶",
+        "pinyin": "nǎi",
+        "tone": 3
+      },
+      {
+        "char": "奶",
+        "pinyin": "nai",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family"
+    ],
+    "definition": "grandma (paternal)",
+    "audioUrl": null
+  },
+  {
+    "id": "er2zi0",
+    "hanzi": "儿子",
+    "pinyinMarks": "érzi",
+    "pinyinNumbers": "er2zi0",
+    "syllables": [
+      {
+        "char": "儿",
+        "pinyin": "ér",
+        "tone": 2
+      },
+      {
+        "char": "子",
+        "pinyin": "zi",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family",
+      "hsk1"
+    ],
+    "definition": "son",
+    "audioUrl": null
+  },
+  {
+    "id": "nv3er2",
+    "hanzi": "女儿",
+    "pinyinMarks": "nǚér",
+    "pinyinNumbers": "nv3er2",
+    "syllables": [
+      {
+        "char": "女",
+        "pinyin": "nǚ",
+        "tone": 3
+      },
+      {
+        "char": "儿",
+        "pinyin": "ér",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family",
+      "hsk1"
+    ],
+    "definition": "daughter",
+    "audioUrl": null
+  },
+  {
+    "id": "hai2zi0",
+    "hanzi": "孩子",
+    "pinyinMarks": "háizi",
+    "pinyinNumbers": "hai2zi0",
+    "syllables": [
+      {
+        "char": "孩",
+        "pinyin": "hái",
+        "tone": 2
+      },
+      {
+        "char": "子",
+        "pinyin": "zi",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family"
+    ],
+    "definition": "child",
+    "audioUrl": null
+  },
+  {
+    "id": "peng2you3",
+    "hanzi": "朋友",
+    "pinyinMarks": "péngyǒu",
+    "pinyinNumbers": "peng2you3",
+    "syllables": [
+      {
+        "char": "朋",
+        "pinyin": "péng",
+        "tone": 2
+      },
+      {
+        "char": "友",
+        "pinyin": "yǒu",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "family",
+      "hsk1"
+    ],
+    "definition": "friend",
+    "audioUrl": null
+  },
+  {
+    "id": "nan2peng2you3",
+    "hanzi": "男朋友",
+    "pinyinMarks": "nánpéngyǒu",
+    "pinyinNumbers": "nan2peng2you3",
+    "syllables": [
+      {
+        "char": "男",
+        "pinyin": "nán",
+        "tone": 2
+      },
+      {
+        "char": "朋",
+        "pinyin": "péng",
+        "tone": 2
+      },
+      {
+        "char": "友",
+        "pinyin": "yǒu",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "boyfriend",
+    "audioUrl": null
+  },
+  {
+    "id": "nv3peng2you3",
+    "hanzi": "女朋友",
+    "pinyinMarks": "nǚpéngyǒu",
+    "pinyinNumbers": "nv3peng2you3",
+    "syllables": [
+      {
+        "char": "女",
+        "pinyin": "nǚ",
+        "tone": 3
+      },
+      {
+        "char": "朋",
+        "pinyin": "péng",
+        "tone": 2
+      },
+      {
+        "char": "友",
+        "pinyin": "yǒu",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "girlfriend",
+    "audioUrl": null
+  },
+  {
+    "id": "hao3peng2you3",
+    "hanzi": "好朋友",
+    "pinyinMarks": "hǎopéngyǒu",
+    "pinyinNumbers": "hao3peng2you3",
+    "syllables": [
+      {
+        "char": "好",
+        "pinyin": "hǎo",
+        "tone": 3
+      },
+      {
+        "char": "朋",
+        "pinyin": "péng",
+        "tone": 2
+      },
+      {
+        "char": "友",
+        "pinyin": "yǒu",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "good friend",
+    "audioUrl": null
+  },
+  {
+    "id": "lao3peng2you3",
+    "hanzi": "老朋友",
+    "pinyinMarks": "lǎopéngyǒu",
+    "pinyinNumbers": "lao3peng2you3",
+    "syllables": [
+      {
+        "char": "老",
+        "pinyin": "lǎo",
+        "tone": 3
+      },
+      {
+        "char": "朋",
+        "pinyin": "péng",
+        "tone": 2
+      },
+      {
+        "char": "友",
+        "pinyin": "yǒu",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "old friend",
+    "audioUrl": null
+  },
+  {
+    "id": "yi4jia1ren2",
+    "hanzi": "一家人",
+    "pinyinMarks": "yìjiārén",
+    "pinyinNumbers": "yi4jia1ren2",
+    "syllables": [
+      {
+        "char": "一",
+        "pinyin": "yì",
+        "tone": 4
+      },
+      {
+        "char": "家",
+        "pinyin": "jiā",
+        "tone": 1
+      },
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "tone": 2
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "a whole family",
+    "audioUrl": null
+  },
+  {
+    "id": "quan2jia1ren2",
+    "hanzi": "全家人",
+    "pinyinMarks": "quánjiārén",
+    "pinyinNumbers": "quan2jia1ren2",
+    "syllables": [
+      {
+        "char": "全",
+        "pinyin": "quán",
+        "tone": 2
+      },
+      {
+        "char": "家",
+        "pinyin": "jiā",
+        "tone": 1
+      },
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "tone": 2
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "the entire family",
+    "audioUrl": null
+  },
+  {
+    "id": "wai4zu3fu4",
+    "hanzi": "外祖父",
+    "pinyinMarks": "wàizǔfù",
+    "pinyinNumbers": "wai4zu3fu4",
+    "syllables": [
+      {
+        "char": "外",
+        "pinyin": "wài",
+        "tone": 4
+      },
+      {
+        "char": "祖",
+        "pinyin": "zǔ",
+        "tone": 3
+      },
+      {
+        "char": "父",
+        "pinyin": "fù",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "maternal grandfather",
+    "audioUrl": null
+  },
+  {
+    "id": "wai4zu3mu3",
+    "hanzi": "外祖母",
+    "pinyinMarks": "wàizǔmǔ",
+    "pinyinNumbers": "wai4zu3mu3",
+    "syllables": [
+      {
+        "char": "外",
+        "pinyin": "wài",
+        "tone": 4
+      },
+      {
+        "char": "祖",
+        "pinyin": "zǔ",
+        "tone": 3
+      },
+      {
+        "char": "母",
+        "pinyin": "mǔ",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "maternal grandmother",
+    "audioUrl": null
+  },
+  {
+    "id": "shuang1bao1tai1",
+    "hanzi": "双胞胎",
+    "pinyinMarks": "shuāngbāotāi",
+    "pinyinNumbers": "shuang1bao1tai1",
+    "syllables": [
+      {
+        "char": "双",
+        "pinyin": "shuāng",
+        "tone": 1
+      },
+      {
+        "char": "胞",
+        "pinyin": "bāo",
+        "tone": 1
+      },
+      {
+        "char": "胎",
+        "pinyin": "tāi",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "twins",
+    "audioUrl": null
+  },
+  {
+    "id": "du2sheng1zi3",
+    "hanzi": "独生子",
+    "pinyinMarks": "dúshēngzǐ",
+    "pinyinNumbers": "du2sheng1zi3",
+    "syllables": [
+      {
+        "char": "独",
+        "pinyin": "dú",
+        "tone": 2
+      },
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "tone": 1
+      },
+      {
+        "char": "子",
+        "pinyin": "zǐ",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "family"
+    ],
+    "definition": "only son",
+    "audioUrl": null
+  },
+  {
+    "id": "chuan2",
+    "hanzi": "船",
+    "pinyinMarks": "chuán",
+    "pinyinNumbers": "chuan2",
+    "syllables": [
+      {
+        "char": "船",
+        "pinyin": "chuán",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "boat; ship",
+    "audioUrl": null
+  },
+  {
+    "id": "lu4",
+    "hanzi": "路",
+    "pinyinMarks": "lù",
+    "pinyinNumbers": "lu4",
+    "syllables": [
+      {
+        "char": "路",
+        "pinyin": "lù",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "road",
+    "audioUrl": null
+  },
+  {
+    "id": "che1",
+    "hanzi": "车",
+    "pinyinMarks": "chē",
+    "pinyinNumbers": "che1",
+    "syllables": [
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "vehicle; car",
+    "audioUrl": null
+  },
+  {
+    "id": "zhan4",
+    "hanzi": "站",
+    "pinyinMarks": "zhàn",
+    "pinyinNumbers": "zhan4",
+    "syllables": [
+      {
+        "char": "站",
+        "pinyin": "zhàn",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "station; stop",
+    "audioUrl": null
+  },
+  {
+    "id": "qiao2",
+    "hanzi": "桥",
+    "pinyinMarks": "qiáo",
+    "pinyinNumbers": "qiao2",
+    "syllables": [
+      {
+        "char": "桥",
+        "pinyin": "qiáo",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "bridge",
+    "audioUrl": null
+  },
+  {
+    "id": "jie1",
+    "hanzi": "街",
+    "pinyinMarks": "jiē",
+    "pinyinNumbers": "jie1",
+    "syllables": [
+      {
+        "char": "街",
+        "pinyin": "jiē",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "street",
+    "audioUrl": null
+  },
+  {
+    "id": "piao4",
+    "hanzi": "票",
+    "pinyinMarks": "piào",
+    "pinyinNumbers": "piao4",
+    "syllables": [
+      {
+        "char": "票",
+        "pinyin": "piào",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "ticket",
+    "audioUrl": null
+  },
+  {
+    "id": "hai3",
+    "hanzi": "海",
+    "pinyinMarks": "hǎi",
+    "pinyinNumbers": "hai3",
+    "syllables": [
+      {
+        "char": "海",
+        "pinyin": "hǎi",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "sea",
+    "audioUrl": null
+  },
+  {
+    "id": "shan1",
+    "hanzi": "山",
+    "pinyinMarks": "shān",
+    "pinyinNumbers": "shan1",
+    "syllables": [
+      {
+        "char": "山",
+        "pinyin": "shān",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "mountain",
+    "audioUrl": null
+  },
+  {
+    "id": "cheng2",
+    "hanzi": "城",
+    "pinyinMarks": "chéng",
+    "pinyinNumbers": "cheng2",
+    "syllables": [
+      {
+        "char": "城",
+        "pinyin": "chéng",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "travel"
+    ],
+    "definition": "city; town",
+    "audioUrl": null
+  },
+  {
+    "id": "fei1ji1",
+    "hanzi": "飞机",
+    "pinyinMarks": "fēijī",
+    "pinyinNumbers": "fei1ji1",
+    "syllables": [
+      {
+        "char": "飞",
+        "pinyin": "fēi",
+        "tone": 1
+      },
+      {
+        "char": "机",
+        "pinyin": "jī",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel",
+      "hsk1"
+    ],
+    "definition": "airplane",
+    "audioUrl": null
+  },
+  {
+    "id": "huo3che1",
+    "hanzi": "火车",
+    "pinyinMarks": "huǒchē",
+    "pinyinNumbers": "huo3che1",
+    "syllables": [
+      {
+        "char": "火",
+        "pinyin": "huǒ",
+        "tone": 3
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "train",
+    "audioUrl": null
+  },
+  {
+    "id": "qi4che1",
+    "hanzi": "汽车",
+    "pinyinMarks": "qìchē",
+    "pinyinNumbers": "qi4che1",
+    "syllables": [
+      {
+        "char": "汽",
+        "pinyin": "qì",
+        "tone": 4
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "car",
+    "audioUrl": null
+  },
+  {
+    "id": "di4tie3",
+    "hanzi": "地铁",
+    "pinyinMarks": "dìtiě",
+    "pinyinNumbers": "di4tie3",
+    "syllables": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "tone": 4
+      },
+      {
+        "char": "铁",
+        "pinyin": "tiě",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "subway",
+    "audioUrl": null
+  },
+  {
+    "id": "ji1chang3",
+    "hanzi": "机场",
+    "pinyinMarks": "jīchǎng",
+    "pinyinNumbers": "ji1chang3",
+    "syllables": [
+      {
+        "char": "机",
+        "pinyin": "jī",
+        "tone": 1
+      },
+      {
+        "char": "场",
+        "pinyin": "chǎng",
+        "tone": 3
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "airport",
+    "audioUrl": null
+  },
+  {
+    "id": "che1zhan4",
+    "hanzi": "车站",
+    "pinyinMarks": "chēzhàn",
+    "pinyinNumbers": "che1zhan4",
+    "syllables": [
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      },
+      {
+        "char": "站",
+        "pinyin": "zhàn",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "station",
+    "audioUrl": null
+  },
+  {
+    "id": "jiu3dian4",
+    "hanzi": "酒店",
+    "pinyinMarks": "jiǔdiàn",
+    "pinyinNumbers": "jiu3dian4",
+    "syllables": [
+      {
+        "char": "酒",
+        "pinyin": "jiǔ",
+        "tone": 3
+      },
+      {
+        "char": "店",
+        "pinyin": "diàn",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "hotel",
+    "audioUrl": null
+  },
+  {
+    "id": "hu4zhao4",
+    "hanzi": "护照",
+    "pinyinMarks": "hùzhào",
+    "pinyinNumbers": "hu4zhao4",
+    "syllables": [
+      {
+        "char": "护",
+        "pinyin": "hù",
+        "tone": 4
+      },
+      {
+        "char": "照",
+        "pinyin": "zhào",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "passport",
+    "audioUrl": null
+  },
+  {
+    "id": "di4tu2",
+    "hanzi": "地图",
+    "pinyinMarks": "dìtú",
+    "pinyinNumbers": "di4tu2",
+    "syllables": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "tone": 4
+      },
+      {
+        "char": "图",
+        "pinyin": "tú",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "map",
+    "audioUrl": null
+  },
+  {
+    "id": "xing2li0",
+    "hanzi": "行李",
+    "pinyinMarks": "xíngli",
+    "pinyinNumbers": "xing2li0",
+    "syllables": [
+      {
+        "char": "行",
+        "pinyin": "xíng",
+        "tone": 2
+      },
+      {
+        "char": "李",
+        "pinyin": "li",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "luggage",
+    "audioUrl": null
+  },
+  {
+    "id": "lv3xing2",
+    "hanzi": "旅行",
+    "pinyinMarks": "lǚxíng",
+    "pinyinNumbers": "lv3xing2",
+    "syllables": [
+      {
+        "char": "旅",
+        "pinyin": "lǚ",
+        "tone": 3
+      },
+      {
+        "char": "行",
+        "pinyin": "xíng",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "travel"
+    ],
+    "definition": "to travel",
+    "audioUrl": null
+  },
+  {
+    "id": "zi4xing2che1",
+    "hanzi": "自行车",
+    "pinyinMarks": "zìxíngchē",
+    "pinyinNumbers": "zi4xing2che1",
+    "syllables": [
+      {
+        "char": "自",
+        "pinyin": "zì",
+        "tone": 4
+      },
+      {
+        "char": "行",
+        "pinyin": "xíng",
+        "tone": 2
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "bicycle",
+    "audioUrl": null
+  },
+  {
+    "id": "chu1zu1che1",
+    "hanzi": "出租车",
+    "pinyinMarks": "chūzūchē",
+    "pinyinNumbers": "chu1zu1che1",
+    "syllables": [
+      {
+        "char": "出",
+        "pinyin": "chū",
+        "tone": 1
+      },
+      {
+        "char": "租",
+        "pinyin": "zū",
+        "tone": 1
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "taxi",
+    "audioUrl": null
+  },
+  {
+    "id": "huo3che1zhan4",
+    "hanzi": "火车站",
+    "pinyinMarks": "huǒchēzhàn",
+    "pinyinNumbers": "huo3che1zhan4",
+    "syllables": [
+      {
+        "char": "火",
+        "pinyin": "huǒ",
+        "tone": 3
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      },
+      {
+        "char": "站",
+        "pinyin": "zhàn",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "train station",
+    "audioUrl": null
+  },
+  {
+    "id": "di4tie3zhan4",
+    "hanzi": "地铁站",
+    "pinyinMarks": "dìtiězhàn",
+    "pinyinNumbers": "di4tie3zhan4",
+    "syllables": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "tone": 4
+      },
+      {
+        "char": "铁",
+        "pinyin": "tiě",
+        "tone": 3
+      },
+      {
+        "char": "站",
+        "pinyin": "zhàn",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "subway station",
+    "audioUrl": null
+  },
+  {
+    "id": "gong1jiao1che1",
+    "hanzi": "公交车",
+    "pinyinMarks": "gōngjiāochē",
+    "pinyinNumbers": "gong1jiao1che1",
+    "syllables": [
+      {
+        "char": "公",
+        "pinyin": "gōng",
+        "tone": 1
+      },
+      {
+        "char": "交",
+        "pinyin": "jiāo",
+        "tone": 1
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "public bus",
+    "audioUrl": null
+  },
+  {
+    "id": "mo2tuo1che1",
+    "hanzi": "摩托车",
+    "pinyinMarks": "mótuōchē",
+    "pinyinNumbers": "mo2tuo1che1",
+    "syllables": [
+      {
+        "char": "摩",
+        "pinyin": "mó",
+        "tone": 2
+      },
+      {
+        "char": "托",
+        "pinyin": "tuō",
+        "tone": 1
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "motorcycle",
+    "audioUrl": null
+  },
+  {
+    "id": "jia1you2zhan4",
+    "hanzi": "加油站",
+    "pinyinMarks": "jiāyóuzhàn",
+    "pinyinNumbers": "jia1you2zhan4",
+    "syllables": [
+      {
+        "char": "加",
+        "pinyin": "jiā",
+        "tone": 1
+      },
+      {
+        "char": "油",
+        "pinyin": "yóu",
+        "tone": 2
+      },
+      {
+        "char": "站",
+        "pinyin": "zhàn",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "gas station",
+    "audioUrl": null
+  },
+  {
+    "id": "hong2lv4deng1",
+    "hanzi": "红绿灯",
+    "pinyinMarks": "hónglǜdēng",
+    "pinyinNumbers": "hong2lv4deng1",
+    "syllables": [
+      {
+        "char": "红",
+        "pinyin": "hóng",
+        "tone": 2
+      },
+      {
+        "char": "绿",
+        "pinyin": "lǜ",
+        "tone": 4
+      },
+      {
+        "char": "灯",
+        "pinyin": "dēng",
+        "tone": 1
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "traffic light",
+    "audioUrl": null
+  },
+  {
+    "id": "fei1ji1chang3",
+    "hanzi": "飞机场",
+    "pinyinMarks": "fēijīchǎng",
+    "pinyinNumbers": "fei1ji1chang3",
+    "syllables": [
+      {
+        "char": "飞",
+        "pinyin": "fēi",
+        "tone": 1
+      },
+      {
+        "char": "机",
+        "pinyin": "jī",
+        "tone": 1
+      },
+      {
+        "char": "场",
+        "pinyin": "chǎng",
+        "tone": 3
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "airfield; airport",
+    "audioUrl": null
+  },
+  {
+    "id": "shou4piao4chu4",
+    "hanzi": "售票处",
+    "pinyinMarks": "shòupiàochù",
+    "pinyinNumbers": "shou4piao4chu4",
+    "syllables": [
+      {
+        "char": "售",
+        "pinyin": "shòu",
+        "tone": 4
+      },
+      {
+        "char": "票",
+        "pinyin": "piào",
+        "tone": 4
+      },
+      {
+        "char": "处",
+        "pinyin": "chù",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "travel"
+    ],
+    "definition": "ticket office",
+    "audioUrl": null
+  },
+  {
+    "id": "chi1",
+    "hanzi": "吃",
+    "pinyinMarks": "chī",
+    "pinyinNumbers": "chi1",
+    "syllables": [
+      {
+        "char": "吃",
+        "pinyin": "chī",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to eat",
+    "audioUrl": null
+  },
+  {
+    "id": "he1",
+    "hanzi": "喝",
+    "pinyinMarks": "hē",
+    "pinyinNumbers": "he1",
+    "syllables": [
+      {
+        "char": "喝",
+        "pinyin": "hē",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to drink",
+    "audioUrl": null
+  },
+  {
+    "id": "kan4",
+    "hanzi": "看",
+    "pinyinMarks": "kàn",
+    "pinyinNumbers": "kan4",
+    "syllables": [
+      {
+        "char": "看",
+        "pinyin": "kàn",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to look; to watch",
+    "audioUrl": null
+  },
+  {
+    "id": "ting1",
+    "hanzi": "听",
+    "pinyinMarks": "tīng",
+    "pinyinNumbers": "ting1",
+    "syllables": [
+      {
+        "char": "听",
+        "pinyin": "tīng",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to listen",
+    "audioUrl": null
+  },
+  {
+    "id": "shuo1",
+    "hanzi": "说",
+    "pinyinMarks": "shuō",
+    "pinyinNumbers": "shuo1",
+    "syllables": [
+      {
+        "char": "说",
+        "pinyin": "shuō",
+        "tone": 1
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to speak",
+    "audioUrl": null
+  },
+  {
+    "id": "zou3",
+    "hanzi": "走",
+    "pinyinMarks": "zǒu",
+    "pinyinNumbers": "zou3",
+    "syllables": [
+      {
+        "char": "走",
+        "pinyin": "zǒu",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to walk; to go",
+    "audioUrl": null
+  },
+  {
+    "id": "pao3",
+    "hanzi": "跑",
+    "pinyinMarks": "pǎo",
+    "pinyinNumbers": "pao3",
+    "syllables": [
+      {
+        "char": "跑",
+        "pinyin": "pǎo",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to run",
+    "audioUrl": null
+  },
+  {
+    "id": "mai3",
+    "hanzi": "买",
+    "pinyinMarks": "mǎi",
+    "pinyinNumbers": "mai3",
+    "syllables": [
+      {
+        "char": "买",
+        "pinyin": "mǎi",
+        "tone": 3
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to buy",
+    "audioUrl": null
+  },
+  {
+    "id": "mai4",
+    "hanzi": "卖",
+    "pinyinMarks": "mài",
+    "pinyinNumbers": "mai4",
+    "syllables": [
+      {
+        "char": "卖",
+        "pinyin": "mài",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to sell",
+    "audioUrl": null
+  },
+  {
+    "id": "lai2",
+    "hanzi": "来",
+    "pinyinMarks": "lái",
+    "pinyinNumbers": "lai2",
+    "syllables": [
+      {
+        "char": "来",
+        "pinyin": "lái",
+        "tone": 2
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to come",
+    "audioUrl": null
+  },
+  {
+    "id": "qu4",
+    "hanzi": "去",
+    "pinyinMarks": "qù",
+    "pinyinNumbers": "qu4",
+    "syllables": [
+      {
+        "char": "去",
+        "pinyin": "qù",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to go",
+    "audioUrl": null
+  },
+  {
+    "id": "ai4",
+    "hanzi": "爱",
+    "pinyinMarks": "ài",
+    "pinyinNumbers": "ai4",
+    "syllables": [
+      {
+        "char": "爱",
+        "pinyin": "ài",
+        "tone": 4
+      }
+    ],
+    "length": 1,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to love",
+    "audioUrl": null
+  },
+  {
+    "id": "xue2xi2",
+    "hanzi": "学习",
+    "pinyinMarks": "xuéxí",
+    "pinyinNumbers": "xue2xi2",
+    "syllables": [
+      {
+        "char": "学",
+        "pinyin": "xué",
+        "tone": 2
+      },
+      {
+        "char": "习",
+        "pinyin": "xí",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to study",
+    "audioUrl": null
+  },
+  {
+    "id": "gong1zuo4",
+    "hanzi": "工作",
+    "pinyinMarks": "gōngzuò",
+    "pinyinNumbers": "gong1zuo4",
+    "syllables": [
+      {
+        "char": "工",
+        "pinyin": "gōng",
+        "tone": 1
+      },
+      {
+        "char": "作",
+        "pinyin": "zuò",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to work",
+    "audioUrl": null
+  },
+  {
+    "id": "xi3huan0",
+    "hanzi": "喜欢",
+    "pinyinMarks": "xǐhuan",
+    "pinyinNumbers": "xi3huan0",
+    "syllables": [
+      {
+        "char": "喜",
+        "pinyin": "xǐ",
+        "tone": 3
+      },
+      {
+        "char": "欢",
+        "pinyin": "huan",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to like",
+    "audioUrl": null
+  },
+  {
+    "id": "zhi1dao4",
+    "hanzi": "知道",
+    "pinyinMarks": "zhīdào",
+    "pinyinNumbers": "zhi1dao4",
+    "syllables": [
+      {
+        "char": "知",
+        "pinyin": "zhī",
+        "tone": 1
+      },
+      {
+        "char": "道",
+        "pinyin": "dào",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to know",
+    "audioUrl": null
+  },
+  {
+    "id": "ren4shi0",
+    "hanzi": "认识",
+    "pinyinMarks": "rènshi",
+    "pinyinNumbers": "ren4shi0",
+    "syllables": [
+      {
+        "char": "认",
+        "pinyin": "rèn",
+        "tone": 4
+      },
+      {
+        "char": "识",
+        "pinyin": "shi",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to recognize; to know (someone)",
+    "audioUrl": null
+  },
+  {
+    "id": "jue2de0",
+    "hanzi": "觉得",
+    "pinyinMarks": "juéde",
+    "pinyinNumbers": "jue2de0",
+    "syllables": [
+      {
+        "char": "觉",
+        "pinyin": "jué",
+        "tone": 2
+      },
+      {
+        "char": "得",
+        "pinyin": "de",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to feel; to think",
+    "audioUrl": null
+  },
+  {
+    "id": "xiu1xi0",
+    "hanzi": "休息",
+    "pinyinMarks": "xiūxi",
+    "pinyinNumbers": "xiu1xi0",
+    "syllables": [
+      {
+        "char": "休",
+        "pinyin": "xiū",
+        "tone": 1
+      },
+      {
+        "char": "息",
+        "pinyin": "xi",
+        "tone": 5
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to rest",
+    "audioUrl": null
+  },
+  {
+    "id": "bang1zhu4",
+    "hanzi": "帮助",
+    "pinyinMarks": "bāngzhù",
+    "pinyinNumbers": "bang1zhu4",
+    "syllables": [
+      {
+        "char": "帮",
+        "pinyin": "bāng",
+        "tone": 1
+      },
+      {
+        "char": "助",
+        "pinyin": "zhù",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to help",
+    "audioUrl": null
+  },
+  {
+    "id": "jie4shao4",
+    "hanzi": "介绍",
+    "pinyinMarks": "jièshào",
+    "pinyinNumbers": "jie4shao4",
+    "syllables": [
+      {
+        "char": "介",
+        "pinyin": "jiè",
+        "tone": 4
+      },
+      {
+        "char": "绍",
+        "pinyin": "shào",
+        "tone": 4
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to introduce",
+    "audioUrl": null
+  },
+  {
+    "id": "hui2da2",
+    "hanzi": "回答",
+    "pinyinMarks": "huídá",
+    "pinyinNumbers": "hui2da2",
+    "syllables": [
+      {
+        "char": "回",
+        "pinyin": "huí",
+        "tone": 2
+      },
+      {
+        "char": "答",
+        "pinyin": "dá",
+        "tone": 2
+      }
+    ],
+    "length": 2,
+    "categories": [
+      "verbs",
+      "hsk1"
+    ],
+    "definition": "to answer",
+    "audioUrl": null
+  },
+  {
+    "id": "da3dian4hua4",
+    "hanzi": "打电话",
+    "pinyinMarks": "dǎdiànhuà",
+    "pinyinNumbers": "da3dian4hua4",
+    "syllables": [
+      {
+        "char": "打",
+        "pinyin": "dǎ",
+        "tone": 3
+      },
+      {
+        "char": "电",
+        "pinyin": "diàn",
+        "tone": 4
+      },
+      {
+        "char": "话",
+        "pinyin": "huà",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to make a phone call",
+    "audioUrl": null
+  },
+  {
+    "id": "kan4dian4shi4",
+    "hanzi": "看电视",
+    "pinyinMarks": "kàndiànshì",
+    "pinyinNumbers": "kan4dian4shi4",
+    "syllables": [
+      {
+        "char": "看",
+        "pinyin": "kàn",
+        "tone": 4
+      },
+      {
+        "char": "电",
+        "pinyin": "diàn",
+        "tone": 4
+      },
+      {
+        "char": "视",
+        "pinyin": "shì",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to watch TV",
+    "audioUrl": null
+  },
+  {
+    "id": "zuo4zuo4ye4",
+    "hanzi": "做作业",
+    "pinyinMarks": "zuòzuòyè",
+    "pinyinNumbers": "zuo4zuo4ye4",
+    "syllables": [
+      {
+        "char": "做",
+        "pinyin": "zuò",
+        "tone": 4
+      },
+      {
+        "char": "作",
+        "pinyin": "zuò",
+        "tone": 4
+      },
+      {
+        "char": "业",
+        "pinyin": "yè",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to do homework",
+    "audioUrl": null
+  },
+  {
+    "id": "da3lan2qiu2",
+    "hanzi": "打篮球",
+    "pinyinMarks": "dǎlánqiú",
+    "pinyinNumbers": "da3lan2qiu2",
+    "syllables": [
+      {
+        "char": "打",
+        "pinyin": "dǎ",
+        "tone": 3
+      },
+      {
+        "char": "篮",
+        "pinyin": "lán",
+        "tone": 2
+      },
+      {
+        "char": "球",
+        "pinyin": "qiú",
+        "tone": 2
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to play basketball",
+    "audioUrl": null
+  },
+  {
+    "id": "ti1zu2qiu2",
+    "hanzi": "踢足球",
+    "pinyinMarks": "tīzúqiú",
+    "pinyinNumbers": "ti1zu2qiu2",
+    "syllables": [
+      {
+        "char": "踢",
+        "pinyin": "tī",
+        "tone": 1
+      },
+      {
+        "char": "足",
+        "pinyin": "zú",
+        "tone": 2
+      },
+      {
+        "char": "球",
+        "pinyin": "qiú",
+        "tone": 2
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to play soccer",
+    "audioUrl": null
+  },
+  {
+    "id": "wan2you2xi4",
+    "hanzi": "玩游戏",
+    "pinyinMarks": "wányóuxì",
+    "pinyinNumbers": "wan2you2xi4",
+    "syllables": [
+      {
+        "char": "玩",
+        "pinyin": "wán",
+        "tone": 2
+      },
+      {
+        "char": "游",
+        "pinyin": "yóu",
+        "tone": 2
+      },
+      {
+        "char": "戏",
+        "pinyin": "xì",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to play games",
+    "audioUrl": null
+  },
+  {
+    "id": "ting1yin1yue4",
+    "hanzi": "听音乐",
+    "pinyinMarks": "tīngyīnyuè",
+    "pinyinNumbers": "ting1yin1yue4",
+    "syllables": [
+      {
+        "char": "听",
+        "pinyin": "tīng",
+        "tone": 1
+      },
+      {
+        "char": "音",
+        "pinyin": "yīn",
+        "tone": 1
+      },
+      {
+        "char": "乐",
+        "pinyin": "yuè",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to listen to music",
+    "audioUrl": null
+  },
+  {
+    "id": "xie3han4zi4",
+    "hanzi": "写汉字",
+    "pinyinMarks": "xiěhànzì",
+    "pinyinNumbers": "xie3han4zi4",
+    "syllables": [
+      {
+        "char": "写",
+        "pinyin": "xiě",
+        "tone": 3
+      },
+      {
+        "char": "汉",
+        "pinyin": "hàn",
+        "tone": 4
+      },
+      {
+        "char": "字",
+        "pinyin": "zì",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to write characters",
+    "audioUrl": null
+  },
+  {
+    "id": "kai1wan2xiao4",
+    "hanzi": "开玩笑",
+    "pinyinMarks": "kāiwánxiào",
+    "pinyinNumbers": "kai1wan2xiao4",
+    "syllables": [
+      {
+        "char": "开",
+        "pinyin": "kāi",
+        "tone": 1
+      },
+      {
+        "char": "玩",
+        "pinyin": "wán",
+        "tone": 2
+      },
+      {
+        "char": "笑",
+        "pinyin": "xiào",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to make a joke",
+    "audioUrl": null
+  },
+  {
+    "id": "zhao3gong1zuo4",
+    "hanzi": "找工作",
+    "pinyinMarks": "zhǎogōngzuò",
+    "pinyinNumbers": "zhao3gong1zuo4",
+    "syllables": [
+      {
+        "char": "找",
+        "pinyin": "zhǎo",
+        "tone": 3
+      },
+      {
+        "char": "工",
+        "pinyin": "gōng",
+        "tone": 1
+      },
+      {
+        "char": "作",
+        "pinyin": "zuò",
+        "tone": 4
+      }
+    ],
+    "length": 3,
+    "categories": [
+      "verbs"
+    ],
+    "definition": "to look for a job",
+    "audioUrl": null
+  }
+]

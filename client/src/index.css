@@ -1,0 +1,184 @@
+@import 'tailwindcss';
+
+/*
+ * Design system — mobile-first, soft commercial polish.
+ * 8pt spacing scale; 16–20px radii; 200ms transitions.
+ */
+@theme {
+  /* Brand & surfaces */
+  --color-brand: #5b6cf0;
+  --color-brand-dark: #4a58d9;
+  --color-brand-50: #eef0fe;
+  --color-record: #e85d5d;
+  --color-record-dark: #d44f4f;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-ink: #0f172a;
+  --color-ink-muted: #64748b;
+  --color-border: #e2e8f0;
+
+  /* Softer tone palette — still distinguishable */
+  --color-tone-1: #d95a52;
+  --color-tone-2: #d4924a;
+  --color-tone-3: #2da871;
+  --color-tone-4: #5b8fd9;
+  --color-tone-5: #94a3b8;
+
+  /* Category accents */
+  --color-cat-numbers: #6366f1;
+  --color-cat-food: #f59e0b;
+  --color-cat-family: #ec4899;
+  --color-cat-travel: #0ea5e9;
+  --color-cat-verbs: #10b981;
+  --color-cat-hsk1: #8b5cf6;
+
+  --shadow-soft: 0 1px 3px rgb(15 23 42 / 0.06);
+  --shadow-card: 0 4px 24px rgb(15 23 42 / 0.06);
+  --shadow-btn: 0 2px 8px rgb(91 108 240 / 0.25);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  @apply text-ink antialiased;
+  font-family:
+    'Plus Jakarta Sans',
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+  background: linear-gradient(165deg, #f8fafc 0%, #f1f5f9 45%, #eef2ff 100%);
+  background-attachment: fixed;
+}
+
+.font-hanzi {
+  font-family:
+    'Noto Serif SC',
+    'PingFang SC',
+    'Hiragino Sans GB',
+    'Microsoft YaHei',
+    serif;
+}
+
+/* Screen & card enter animations */
+@keyframes screen-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes success-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  60% {
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-4px);
+  }
+  75% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes recording-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgb(232 93 93 / 0.45);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgb(232 93 93 / 0);
+  }
+}
+
+@keyframes progress-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.animate-screen-enter {
+  animation: screen-enter 0.28s ease-out both;
+}
+
+.animate-card-enter {
+  animation: card-enter 0.3s ease-out both;
+}
+
+.animate-success {
+  animation: success-pop 0.35s ease-out both;
+}
+
+.animate-fail {
+  animation: shake 0.4s ease-out both;
+}
+
+.recording-dot {
+  animation: recording-pulse 1.2s ease-in-out infinite;
+}
+
+.recording-ring {
+  box-shadow: 0 0 0 3px rgb(232 93 93 / 0.2);
+}
+
+.safe-area {
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

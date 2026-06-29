@@ -1,0 +1,23 @@
+{
+  "name": "mandarin-tone-trainer",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Web app that drills Mandarin pronunciation with a tone-focused flashcard loop.",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run build:words && concurrently -n client,server -c blue,green \"npm run dev -w client\" \"npm run dev -w server\"",
+    "dev:client": "npm run build:words && npm run dev -w client",
+    "dev:server": "npm run dev -w server",
+    "build": "npm run build:words && npm run build -w client",
+    "build:words": "node scripts/build-words.mjs",
+    "build:audio": "node --env-file=server/.env scripts/generate-audio.mjs",
+    "start": "npm run start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "pinyin-pro": "^3.26.0"
+  }
+}
