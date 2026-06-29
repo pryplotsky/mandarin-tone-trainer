@@ -15,7 +15,36 @@ const TONE_MATCH_THRESHOLD = 8
 /** Minimum voiced pitch frames needed to classify a syllable. */
 const MIN_PITCH_POINTS = 3
 
-/** Mean-squared deviation from an idealized target contour (lower = better fit). */
+/**
+ * Below this pitch variance (semitones²) the contour is essentially silence/noise
+ * — far too little movement to be any tone — so it's treated as flat.
+ */
+const TINY_VARIANCE = 0.5
+
+/**
+ * A rising/falling/dipping (contour) tone is only chosen over a flat tone if it
+ * explains the pitch movement clearly better — its fit error must be at most this
+ * fraction of the flat-fit error (i.e. it accounts for ≳30% more of the variance).
+ * This keeps gentle noise from reading as a slope while still catching real,
+ * shallow Tone 3 dips that a hard variance gate used to misclassify as flat.
+ */
+const CONTOUR_GAIN = 0.72
+
+/** Variance of the contour's pitch values (semitones²). */
+function contourVariance(pts: { x: number; semi: number }[]): number {
+  if (pts.length === 0) return 0
+  const mean = pts.reduce((s, p) => s + p.semi, 0) / pts.length
+  return pts.reduce((s, p) => s + (p.semi - mean) ** 2, 0) / pts.length
+}
+
+/**
+ * Shape-fit error: residual after fitting the target contour to the user's with
+ * a mean offset **and a non-negative scale**. Scaling makes the match amplitude-
+ * independent (a gentle and an exaggerated rise both match tone 2), while the
+ * non-negative constraint keeps direction meaningful (a fall can't match a rise).
+ * This fixes tones 2/4 being misread as flat when produced with realistic, small
+ * pitch excursions.
+ */
 function contourFitError(tone: Tone, seg: SyllableContour): number {
   const pts = seg.points
   if (pts.length < 2) return Infinity
@@ -25,11 +54,20 @@ function contourFitError(tone: Tone, seg: SyllableContour): number {
   const targetMean =
     pts.reduce((s, p) => s + interpShape(shape, p.x), 0) / pts.length
 
+  let num = 0
+  let den = 0
+  for (const p of pts) {
+    const tc = interpShape(shape, p.x) - targetMean
+    num += (p.semi - userMean) * tc
+    den += tc * tc
+  }
+  // den ≈ 0 → flat target: scale is irrelevant, residual is the user's variance.
+  const scale = den < 1e-6 ? 0 : Math.max(0, num / den)
+
   let sumSq = 0
   for (const p of pts) {
-    const aligned = interpShape(shape, p.x) - targetMean + userMean
-    const diff = p.semi - aligned
-    sumSq += diff * diff
+    const fit = userMean + scale * (interpShape(shape, p.x) - targetMean)
+    sumSq += (p.semi - fit) ** 2
   }
   return sumSq / pts.length
 }
@@ -46,18 +84,32 @@ function classifyTone(seg: SyllableContour): {
     }
   }
 
-  let detected: Tone = 1
-  let bestErr = Infinity
   const fitErrors = {} as Record<Tone, number>
+  for (const t of ALL_TONES) fitErrors[t] = contourFitError(t, seg)
 
-  for (const t of ALL_TONES) {
-    const err = contourFitError(t, seg)
-    fitErrors[t] = err
-    if (err < bestErr) {
-      bestErr = err
-      detected = t
+  // The better-fitting flat tone (1/5) is the baseline.
+  const flatTone: Tone = fitErrors[5] < fitErrors[1] ? 5 : 1
+
+  // Essentially no pitch movement → flat.
+  if (contourVariance(seg.points) < TINY_VARIANCE) {
+    return { detected: flatTone, fitErrors }
+  }
+
+  // Best contour (non-flat) tone candidate.
+  let contourTone: Tone = 2
+  let contourErr = Infinity
+  for (const t of [2, 3, 4] as Tone[]) {
+    if (fitErrors[t] < contourErr) {
+      contourErr = fitErrors[t]
+      contourTone = t
     }
   }
+
+  // Only prefer the contour tone if it beats the flat fit by a clear margin;
+  // comparing against the flat baseline (not raw variance) makes this robust to
+  // how loud/expressive the speaker is.
+  const detected =
+    contourErr <= fitErrors[flatTone] * CONTOUR_GAIN ? contourTone : flatTone
 
   return { detected, fitErrors }
 }

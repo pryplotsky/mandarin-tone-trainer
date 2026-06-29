@@ -12,9 +12,11 @@ export interface SyllableContour {
   points: { x: number; semi: number }[]
 }
 
-const WINDOW = 2048
-const HOP_S = 0.02 // 20 ms hop
-const MIN_CLARITY = 0.85
+// Window kept short enough not to smear fast pitch movement (Tone 4 falls in
+// ~150 ms), but long enough to resolve low voices (~2 cycles of 70 Hz ≈ 30 ms).
+const WINDOW = 1536
+const HOP_S = 0.01 // 10 ms hop — more frames so short tones (4!) keep their slope
+const MIN_CLARITY = 0.8
 const MIN_HZ = 70
 const MAX_HZ = 500
 
@@ -67,16 +69,18 @@ function trimSilence(samples: Float32Array, sampleRate: number): Float32Array {
   }
   if (peakRms === 0) return samples
 
-  // Speech = frames above 12% of the loudest frame.
-  const gate = peakRms * 0.12
+  // Speech = frames above 6% of the loudest frame. Kept low so the quiet onset
+  // of a rising Tone 2 and the falling/creaky tail of Tone 4 aren't clipped
+  // (over-trimming those edges destroys the very slope we need to detect).
+  const gate = peakRms * 0.06
   let first = rms.findIndex((r) => r >= gate)
   let last = rms.length - 1
   while (last > first && rms[last] < gate) last--
   if (first < 0) return samples
 
-  // Keep a small margin around the detected speech so onsets aren't clipped.
-  first = Math.max(0, first - 1)
-  last = Math.min(rms.length - 1, last + 1)
+  // Keep a generous margin around the detected speech so edges survive.
+  first = Math.max(0, first - 3)
+  last = Math.min(rms.length - 1, last + 3)
   const start = first * win
   const end = Math.min(samples.length, (last + 1) * win)
   return samples.subarray(start, end)
@@ -127,9 +131,13 @@ function correctOctaveJumps(points: ContourPoint[]): ContourPoint[] {
   return out
 }
 
-/** Replace each frame's Hz with the median of a small window — kills outliers. */
-function medianSmoothHz(points: ContourPoint[], radius = 2): ContourPoint[] {
-  if (points.length < 3) return points
+/**
+ * Replace each frame's Hz with the median of a small window — kills outliers.
+ * Uses a narrow radius (and skips entirely for short syllables) so it removes
+ * single-frame glitches without flattening genuine slopes (Tone 2/4).
+ */
+function medianSmoothHz(points: ContourPoint[], radius = 1): ContourPoint[] {
+  if (points.length < 6) return points
   return points.map((p, i) => {
     const lo = Math.max(0, i - radius)
     const hi = Math.min(points.length, i + radius + 1)
